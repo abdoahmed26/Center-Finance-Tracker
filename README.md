@@ -12,7 +12,7 @@ A responsive finance dashboard for tracking center income, expenses, and net cas
 - Responsive RTL dashboard UI
 - Installable PWA manifest and service worker offline fallback
 
-## Tech Stack
+## Tech Stack 
 
 - Next.js 16 App Router
 - React 19
